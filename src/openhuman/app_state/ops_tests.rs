@@ -206,20 +206,32 @@ fn runtime_snapshot_cache_hit_within_ttl() {
     let _reset = SnapshotCacheResetGuard;
 
     let dummy = build_dummy_runtime_snapshot();
-    *RUNTIME_SNAPSHOT_CACHE.lock() = Some(CachedRuntimeSnapshot {
-        snapshot: dummy.clone(),
-        fetched_at: Instant::now(),
-    });
+    let fetched_at = Instant::now();
 
-    let cache = RUNTIME_SNAPSHOT_CACHE.lock();
-    let entry = cache.as_ref().expect("cache should have entry");
+    // Hold the lock for the entire write-then-read sequence so no concurrent
+    // test can overwrite RUNTIME_SNAPSHOT_CACHE between the write and the read.
+    let (elapsed, phase) = {
+        let mut cache = RUNTIME_SNAPSHOT_CACHE.lock();
+        *cache = Some(CachedRuntimeSnapshot {
+            snapshot: dummy.clone(),
+            fetched_at,
+        });
+        let entry = cache.as_ref().expect("cache should have entry");
+        (
+            entry.fetched_at.elapsed(),
+            entry.snapshot.autocomplete.phase.clone(),
+        )
+    };
     assert!(
-        entry.fetched_at.elapsed() < RUNTIME_SNAPSHOT_TTL,
+        elapsed < RUNTIME_SNAPSHOT_TTL,
         "fresh entry should be within TTL"
     );
-    assert_eq!(entry.snapshot.autocomplete.phase, dummy.autocomplete.phase);
+    assert_eq!(phase, dummy.autocomplete.phase);
 }
 
+// This test verifies pure Instant arithmetic — no global cache state needed.
+// Using the global cache here would race with cache_hit_within_ttl when tests
+// run in parallel, causing a flaky "stale entry should be past TTL" failure.
 #[test]
 fn runtime_snapshot_cache_miss_after_ttl() {
     let _cache_lock = APP_STATE_CACHE_TEST_LOCK.lock();

@@ -335,8 +335,8 @@ impl McpHttpClient {
         let session_id = self.state.lock().session_id.clone();
         let mut request = self
             .apply_auth(self.http.get(&self.endpoint), false)
-            .header(ACCEPT, "text/event-stream")
-            .header(HEADER_PROTOCOL_VERSION, protocol_version);
+            .header(HEADER_PROTOCOL_VERSION, protocol_version)
+            .header(ACCEPT, "text/event-stream");
         if let Some(session_id) = session_id {
             request = request.header(HEADER_SESSION_ID, session_id);
         }
@@ -486,6 +486,7 @@ impl McpHttpClient {
         let protocol_version = self.state.lock().negotiated_protocol_version.clone();
         let session_id = self.state.lock().session_id.clone();
         let mut request = self.apply_auth(request, initialize);
+        request = request.header(ACCEPT, MCP_HTTP_ACCEPT);
         request = request.header(HEADER_METHOD, method);
         if let Some(name) = name {
             request = request.header(HEADER_NAME, name);
@@ -534,7 +535,12 @@ impl McpHttpClient {
     where
         T: for<'de> Deserialize<'de>,
     {
-        let response = self.http.get(url).send().await?;
+        let response = self
+            .http
+            .get(url)
+            .header(ACCEPT, "application/json")
+            .send()
+            .await?;
         let status = response.status();
         let text = response.text().await?;
         if !status.is_success() {
