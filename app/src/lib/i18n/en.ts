@@ -2456,6 +2456,14 @@ const en: TranslationMap = {
   'pages.settings.account.privacyDesc': 'Control what data leaves your computer',
   'pages.settings.account.recoveryPhrase': 'Recovery phrase',
   'pages.settings.account.recoveryPhraseDesc': 'View and back up your account recovery phrase',
+  'pages.settings.account.walletAddresses': 'Wallet addresses',
+  'pages.settings.account.walletAddressesDesc':
+    'View the wallet addresses derived from your recovery phrase',
+  'pages.settings.walletAddresses.intro':
+    'These addresses are derived from your recovery phrase. The EVM address below is the one we sign Base transactions with (Uniswap swaps, transfers).',
+  'pages.settings.walletAddresses.notConfigured':
+    'Set up your recovery phrase first so we can derive your wallet addresses.',
+  'pages.settings.walletAddresses.baseSignerTag': 'Signs Base txs',
   'pages.settings.account.team': 'Team',
   'pages.settings.account.teamDesc': 'Manage team members and permissions',
   'pages.settings.accountSection.description':
@@ -3284,6 +3292,9 @@ const en: TranslationMap = {
   'settings.mascot.active': 'Active',
   'settings.mascot.characterDesc': 'Choose your OpenHuman character.',
   'settings.mascot.characterHeading': 'Character',
+  'settings.mascot.character.presetsLabel': 'Mascot design',
+  'settings.mascot.character.presetOpenhuman': 'OpenHuman',
+  'settings.mascot.character.presetToshi': 'Toshi',
   'settings.mascot.customGifError':
     'Enter an HTTPS .gif URL, loopback HTTP .gif URL, file:// .gif URL, or local .gif path.',
   'settings.mascot.customGifHeading': 'Custom GIF avatar',
@@ -3331,6 +3342,7 @@ const en: TranslationMap = {
   'settings.mascot.voice.previewText': "Hi, I'm your assistant. This is a voice preview.",
   'settings.mascot.voice.previewing': 'Previewing…',
   'settings.mascot.voice.reset': 'Reset to default',
+  'settings.mascot.voice.toshiLockedNotice': 'Toshi uses a dedicated voice',
   'settings.mascot.voice.useLocaleDefault': 'Match the app language',
   'settings.mascot.voice.useLocaleDefaultDesc':
     'Auto-pick a voice for the current interface language.',

@@ -10,6 +10,7 @@ mod execution;
 mod ops;
 mod rpc;
 mod schemas;
+mod uniswap;
 
 #[cfg(test)]
 pub(crate) mod test_support;
@@ -35,3 +36,4 @@ pub use schemas::{
     all_controller_schemas, all_registered_controllers, all_wallet_controller_schemas,
     all_wallet_registered_controllers, schemas, wallet_schemas,
 };
+pub use uniswap::{buy_toshi_on_base, prepare_buy_toshi_on_base};
