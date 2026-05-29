@@ -303,6 +303,7 @@ const en: TranslationMap = {
   'memory.tab.calls': 'Calls',
   'memory.tab.diagram': 'Diagram',
   'memory.tab.centrality': 'Centrality',
+  'memory.tab.bridges': 'Bridges',
   'memory.tab.settings': 'Settings',
   'memory.analyzeNow': 'Analyze Now',
   'graphCentrality.title': 'Knowledge Graph Centrality',
@@ -330,6 +331,36 @@ const en: TranslationMap = {
   'graphCentrality.bridgeBadge': 'connector',
   'graphCentrality.bridgeTitle': 'Connector — more influential than its link count suggests',
   'graphCentrality.degreeTitle': '{in} in · {out} out',
+
+  'graphBridges.title': 'Graph Bridges',
+  'graphBridges.intro':
+    'Articulation points are entities whose removal would disconnect the memory graph. Bridges are the lone relations holding two halves together. Lose one and a swath of context goes silent — a structural vulnerability neither degree nor PageRank surfaces.',
+  'graphBridges.loading': 'Computing structural cuts…',
+  'graphBridges.errorPrefix': 'Could not load the graph:',
+  'graphBridges.retry': 'Retry',
+  'graphBridges.empty': 'No knowledge graph yet.',
+  'graphBridges.emptyHint':
+    'As the assistant records connected facts about you, the structural single-points-of-failure will surface here.',
+  'graphBridges.namespaceLabel': 'Namespace',
+  'graphBridges.namespaceAll': 'All namespaces',
+  'graphBridges.metricEntities': 'Entities',
+  'graphBridges.metricConnections': 'Connections',
+  'graphBridges.metricArticulations': 'Articulations',
+  'graphBridges.summaryCaption': '{bridges} bridges · {components} components',
+  'graphBridges.summaryCaptionOne': '{bridges} bridges · single component',
+  'graphBridges.summaryCaptionOneBridge': '1 bridge · {components} components',
+  'graphBridges.summaryCaptionOneBridgeOneComponent': '1 bridge · single component',
+  'graphBridges.articulationsHeading': 'Articulation entities',
+  'graphBridges.noFragiles':
+    'No structural single-points-of-failure — every link sits in at least one cycle.',
+  'graphBridges.colRank': '#',
+  'graphBridges.colEntity': 'Entity',
+  'graphBridges.colLinks': 'Links',
+  'graphBridges.articulationBadge': 'cut vertex',
+  'graphBridges.articulationTitle':
+    'Removing this entity would disconnect the graph: clusters that pass through it lose their link to each other.',
+  'graphBridges.bridgesHeading': 'Bridge relations',
+  'graphBridges.noBridges': 'No bridges — every relation sits in at least one cycle.',
 
   // Memory Tree status panel (#1856 Part 1)
   'memoryTree.status.title': 'Memory Tree',
