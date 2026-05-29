@@ -303,6 +303,7 @@ const en: TranslationMap = {
   'memory.tab.calls': 'Calls',
   'memory.tab.diagram': 'Diagram',
   'memory.tab.centrality': 'Centrality',
+  'memory.tab.provenance': 'Provenance',
   'memory.tab.settings': 'Settings',
   'memory.analyzeNow': 'Analyze Now',
   'graphCentrality.title': 'Knowledge Graph Centrality',
@@ -330,6 +331,37 @@ const en: TranslationMap = {
   'graphCentrality.bridgeBadge': 'connector',
   'graphCentrality.bridgeTitle': 'Connector — more influential than its link count suggests',
   'graphCentrality.degreeTitle': '{in} in · {out} out',
+
+  'documentProvenance.title': 'Document Provenance',
+  'documentProvenance.intro':
+    "Every other lens analyses the (subject, predicate, object) triple side of the graph. This one pivots on the OTHER side — each relation's source documents — to surface which documents are load-bearing (carry knowledge no other source attests), which corroborate each other, and how much of your memory is single-sourced.",
+  'documentProvenance.loading': 'Computing provenance footprint…',
+  'documentProvenance.errorPrefix': 'Could not load the graph:',
+  'documentProvenance.retry': 'Retry',
+  'documentProvenance.empty': 'No knowledge graph yet.',
+  'documentProvenance.emptyHint':
+    'As the assistant records relations sourced from your documents, their provenance footprint will surface here.',
+  'documentProvenance.namespaceLabel': 'Namespace',
+  'documentProvenance.namespaceAll': 'All namespaces',
+  'documentProvenance.metricDocuments': 'Documents',
+  'documentProvenance.metricCoverage': 'Provenance coverage',
+  'documentProvenance.metricSingleSource': 'Single-source share',
+  'documentProvenance.unsourcedCaption': '{count} relations without provenance',
+  'documentProvenance.unsourcedCaptionOne': '1 relation without provenance',
+  'documentProvenance.docsHeading': 'Per-document footprint',
+  'documentProvenance.noDocuments': 'No documents are linked to any relation yet.',
+  'documentProvenance.colRank': '#',
+  'documentProvenance.colDocument': 'Document',
+  'documentProvenance.colRelations': 'Rels',
+  'documentProvenance.colEntities': 'Ents',
+  'documentProvenance.colExclusive': 'Only',
+  'documentProvenance.loadBearingBadge': 'load-bearing',
+  'documentProvenance.loadBearingTitle':
+    'This document attests at least one relation no other source also attests — its removal would drop that knowledge.',
+  'documentProvenance.pairsHeading': 'Top overlap pairs',
+  'documentProvenance.corroboratesWith': 'corroborates with',
+  'documentProvenance.noOverlap':
+    'No documents corroborate each other yet — every source carries a disjoint set of entities.',
 
   // Memory Tree status panel (#1856 Part 1)
   'memoryTree.status.title': 'Memory Tree',
