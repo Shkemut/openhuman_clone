@@ -436,6 +436,7 @@ const en: TranslationMap = {
   'graphReach.metricRadius': 'Radius',
   'graphReach.summaryCaption': '{components} components · largest holds {giant}',
   'graphReach.summaryCaptionOne': '1 component · {giant} entities',
+  'graphReach.summaryCaptionOneAndOne': '1 component · 1 entity',
   'graphReach.rankedHeading': 'Most central entities',
   'graphReach.colRank': '#',
   'graphReach.colEntity': 'Entity',
