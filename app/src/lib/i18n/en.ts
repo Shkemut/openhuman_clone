@@ -300,6 +300,7 @@ const en: TranslationMap = {
   'memory.tab.calls': 'Calls',
   'memory.tab.diagram': 'Diagram',
   'memory.tab.centrality': 'Centrality',
+  'memory.tab.vocab': 'Vocabulary',
   'memory.tab.settings': 'Settings',
   'memory.analyzeNow': 'Analyze Now',
   'graphCentrality.title': 'Knowledge Graph Centrality',
@@ -327,6 +328,28 @@ const en: TranslationMap = {
   'graphCentrality.bridgeBadge': 'connector',
   'graphCentrality.bridgeTitle': 'Connector — more influential than its link count suggests',
   'graphCentrality.degreeTitle': '{in} in · {out} out',
+
+  'predicateDiversity.title': 'Predicate Diversity',
+  'predicateDiversity.intro':
+    'Every other lens analyses the graph (who points at whom). This lens analyses the VOCABULARY: how varied are the relations the assistant has built — and how evenly is that vocabulary used? Two graphs with the same number of relations can carry very different amounts of structural surprise.',
+  'predicateDiversity.loading': 'Computing vocabulary diversity…',
+  'predicateDiversity.errorPrefix': 'Could not load the graph:',
+  'predicateDiversity.retry': 'Retry',
+  'predicateDiversity.empty': 'No knowledge graph yet.',
+  'predicateDiversity.emptyHint':
+    'As the assistant records relations about you, the shape of your predicate vocabulary will surface here.',
+  'predicateDiversity.namespaceLabel': 'Namespace',
+  'predicateDiversity.namespaceAll': 'All namespaces',
+  'predicateDiversity.metricDistinct': 'Distinct predicates',
+  'predicateDiversity.metricEntropy': 'Entropy (bits)',
+  'predicateDiversity.metricEvenness': 'Evenness',
+  'predicateDiversity.summaryCaption': '{relations} relations counted',
+  'predicateDiversity.summaryCaptionOne': '1 relation counted',
+  'predicateDiversity.rankedHeading': 'Top predicates',
+  'predicateDiversity.colRank': '#',
+  'predicateDiversity.colPredicate': 'Predicate',
+  'predicateDiversity.colFrequency': 'Frequency',
+  'predicateDiversity.colCount': 'Count',
 
   // Memory Tree status panel (#1856 Part 1)
   'memoryTree.status.title': 'Memory Tree',
