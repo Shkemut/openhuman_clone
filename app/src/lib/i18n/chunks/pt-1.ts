@@ -1645,6 +1645,8 @@ const pt1: TranslationMap = {
   'knowledgeGaps.kindLeaf': 'leaf',
   'knowledgeGaps.objectOnly': 'mentioned, never described',
   'knowledgeGaps.truncated': 'Showing {shown} of {total} sparse entities.',
+  'knowledgeGaps.namespaceLabel': 'Namespace',
+  'knowledgeGaps.namespaceAll': 'All namespaces',
 };
 
 export default pt1;
