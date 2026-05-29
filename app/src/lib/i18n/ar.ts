@@ -4063,6 +4063,24 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'لا يمكن تعديل العوامل المدمجة. يمكنك تفعيلها أو تعطيلها أو إعادة ضبطها من قائمة العوامل.',
+  'memory.tab.bundles': 'Bundles',
+  'predicateBundles.empty': 'لا يوجد رسم معرفة بعد.',
+  'predicateBundles.emptyHint': 'كلما سجّل المساعد علاقات عنك، ستظهر هنا الأزواج الكثيفة (متعددة المسندات).',
+  'predicateBundles.errorPrefix': 'تعذّر تحميل الرسم البياني:',
+  'predicateBundles.intro': 'لكل زوج كيانات مرتّب: كم عدد المسندات المتمايزة التي تربطه؟ زوج يربطه مسند واحد علاقة رقيقة؛ زوج يربطه ثلاثة أو أربعة مسندات علاقة كثيفة — كيانان مرتبطان بشكل ذي معنى بأكثر من طريقة. لا تكشف لا تكرارات المسند ولا تداخل الجوار عن ذلك.',
+  'predicateBundles.loading': 'يجري حساب كثافة العلاقات…',
+  'predicateBundles.metricMaxThickness': 'أقصى كثافة',
+  'predicateBundles.metricPairs': 'أزواج متمايزة',
+  'predicateBundles.metricThick': 'علاقات كثيفة',
+  'predicateBundles.namespaceAll': 'كل مساحات الأسماء',
+  'predicateBundles.namespaceLabel': 'مساحة الأسماء',
+  'predicateBundles.rankedHeading': 'أعلى الحزم',
+  'predicateBundles.retry': 'إعادة المحاولة',
+  'predicateBundles.summaryCaption': '{relations} علاقات عبر {pairs} أزواج',
+  'predicateBundles.summaryCaptionOneEach': 'علاقة واحدة عبر زوج واحد',
+  'predicateBundles.summaryCaptionOnePair': '{relations} علاقات عبر زوج واحد',
+  'predicateBundles.summaryCaptionOneRelation': 'علاقة واحدة عبر {pairs} أزواج',
+  'predicateBundles.title': 'حزم المسندات',
 };
 
 export default messages;
