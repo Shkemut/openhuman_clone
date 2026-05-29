@@ -4152,6 +4152,26 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'Agen bawaan tidak dapat diedit. Anda dapat mengaktifkan, menonaktifkan, atau meresetnya dari daftar agen.',
+  'knowledgeGaps.allConnected': 'Every entity is well-connected — no gaps found.',
+  'knowledgeGaps.empty': 'No knowledge graph yet.',
+  'knowledgeGaps.emptyHint': 'As the assistant records facts, sparsely-connected entities will surface here.',
+  'knowledgeGaps.errorPrefix': 'Could not load the graph:',
+  'knowledgeGaps.heading': 'Sparse entities',
+  'knowledgeGaps.intro': 'The inverse of centrality: entities the assistant has barely recorded anything about — orphans (no connections) and leaves (a single connection) — the best candidates to learn more about.',
+  'knowledgeGaps.kindLeaf': 'leaf',
+  'knowledgeGaps.kindOrphan': 'orphan',
+  'knowledgeGaps.loading': 'Finding gaps…',
+  'knowledgeGaps.metricEntities': 'Entities',
+  'knowledgeGaps.metricLeaves': 'Leaves',
+  'knowledgeGaps.metricOrphans': 'Orphans',
+  'knowledgeGaps.namespaceAll': 'All namespaces',
+  'knowledgeGaps.namespaceLabel': 'Namespace',
+  'knowledgeGaps.objectOnly': 'mentioned, never described',
+  'knowledgeGaps.ratioCaption': '{ratio}% of entities are sparsely connected',
+  'knowledgeGaps.retry': 'Retry',
+  'knowledgeGaps.title': 'Knowledge Gaps',
+  'knowledgeGaps.truncated': 'Showing {shown} of {total} sparse entities.',
+  'memory.tab.gaps': 'Gaps',
 };
 
 export default messages;
