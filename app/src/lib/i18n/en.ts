@@ -312,6 +312,8 @@ const en: TranslationMap = {
   'entityDuplicates.loading': 'Scanning for duplicates…',
   'entityDuplicates.errorPrefix': 'Could not load the graph:',
   'entityDuplicates.retry': 'Retry',
+  'entityDuplicates.namespaceLabel': 'Namespace',
+  'entityDuplicates.namespaceAll': 'All namespaces',
   'entityDuplicates.empty': 'No knowledge graph yet.',
   'entityDuplicates.emptyHint':
     'As the assistant records entities, any duplicate spellings will surface here.',
