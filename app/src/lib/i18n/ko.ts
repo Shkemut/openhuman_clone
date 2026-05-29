@@ -4294,6 +4294,19 @@ const messages: TranslationMap = {
   'autocomplete.debounceMs': '디바운스 (ms)',
   'autocomplete.maxChars': '최대 컨텍스트 문자 수',
   'autocomplete.overlayTtlMs': '오버레이 시간 초과 (ms)',
+  'graphExport.countLabel': '{count} facts ready to export.',
+  'graphExport.downloadButton': 'Download {format}',
+  'graphExport.empty': 'No knowledge graph to export yet.',
+  'graphExport.emptyHint': 'Once the assistant records facts about you, you can export them here.',
+  'graphExport.errorPrefix': 'Could not load the graph:',
+  'graphExport.formatCsv': 'CSV',
+  'graphExport.formatJson': 'JSON',
+  'graphExport.formatLabel': 'Format',
+  'graphExport.intro': 'Take your knowledge graph with you. Download every recorded fact as JSON or CSV — your data, portable and yours to keep.',
+  'graphExport.loading': 'Loading the graph…',
+  'graphExport.title': 'Graph Export',
+  'memory.tab.export': 'Export',
+  'graphExport.retry': 'Retry',
 };
 
 export default messages;
