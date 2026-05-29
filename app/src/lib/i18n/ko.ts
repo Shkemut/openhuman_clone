@@ -4105,6 +4105,23 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     '기본 제공 에이전트는 편집할 수 없습니다. 에이전트 목록에서 활성화, 비활성화 또는 초기화할 수 있습니다.',
+  'memory.tab.relationships': 'Relationships',
+  'relationshipTypes.empty': 'No knowledge graph yet.',
+  'relationshipTypes.emptyHint': 'As the assistant records related facts, the relationship types it uses will appear here.',
+  'relationshipTypes.errorPrefix': 'Could not load the graph:',
+  'relationshipTypes.heading': 'Most-used relationships',
+  'relationshipTypes.intro': 'A profile of the relationship vocabulary in your memory graph — which predicates connect facts, how often, and how often a relationship is mutual.',
+  'relationshipTypes.loading': 'Profiling relationships…',
+  'relationshipTypes.metricEdges': 'Edges',
+  'relationshipTypes.metricPredicates': 'Predicates',
+  'relationshipTypes.metricReciprocity': 'Reciprocity',
+  'relationshipTypes.namespaceAll': 'All namespaces',
+  'relationshipTypes.namespaceLabel': 'Namespace',
+  'relationshipTypes.reciprocalShort': '{rate}% mutual',
+  'relationshipTypes.reciprocalTitle': '{count} reciprocated',
+  'relationshipTypes.retry': 'Retry',
+  'relationshipTypes.title': 'Relationship Types',
+  'relationshipTypes.truncated': 'Showing the top {shown} of {total} predicates.',
 };
 
 export default messages;
