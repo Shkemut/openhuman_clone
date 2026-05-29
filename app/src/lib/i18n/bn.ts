@@ -4135,6 +4135,24 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'বিল্ট-ইন এজেন্ট সম্পাদনা করা যাবে না। আপনি এজেন্ট তালিকা থেকে সেগুলো সক্রিয়, নিষ্ক্রিয় বা পুনরায় সেট করতে পারেন।',
+  'entityDuplicates.allClean': 'No duplicate spellings detected — your entities look clean.',
+  'entityDuplicates.blankEntity': '(blank)',
+  'entityDuplicates.empty': 'No knowledge graph yet.',
+  'entityDuplicates.emptyHint': 'As the assistant records entities, any duplicate spellings will surface here.',
+  'entityDuplicates.errorPrefix': 'Could not load the graph:',
+  'entityDuplicates.heading': 'Likely duplicate entities',
+  'entityDuplicates.intro': 'The graph stores names verbatim, so the same thing can fragment across spellings (case, spacing). These entities normalize to the same name — likely duplicates worth reconciling.',
+  'entityDuplicates.loading': 'Scanning for duplicates…',
+  'entityDuplicates.metricAffected': 'Affected',
+  'entityDuplicates.metricClusters': 'Duplicate sets',
+  'entityDuplicates.metricEntities': 'Entities',
+  'entityDuplicates.namespaceAll': 'All namespaces',
+  'entityDuplicates.namespaceLabel': 'Namespace',
+  'entityDuplicates.retry': 'Retry',
+  'entityDuplicates.title': 'Duplicate Entities',
+  'entityDuplicates.truncated': 'Showing {shown} of {total} duplicate sets.',
+  'entityDuplicates.variantTitle': '{degree} connections',
+  'memory.tab.duplicates': 'Duplicates',
 };
 
 export default messages;
