@@ -1055,6 +1055,8 @@ async fn llm_meeting_basic(
 /// leak from a chat-completions response (markdown asterisks, fenced
 /// code, leading bullets). Keep punctuation that affects prosody
 /// (commas, periods, question marks) intact.
+///
+/// Shared implementation lives in `wav::strip_for_speech`.
 fn strip_for_speech(text: &str) -> String {
     // Strip reasoning-model <think>...</think> blocks before we strip
     // markdown. DeepSeek / GMI / qwen-style reasoning models emit
