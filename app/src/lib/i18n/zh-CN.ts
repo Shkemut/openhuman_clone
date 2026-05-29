@@ -3938,6 +3938,26 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     '内置智能体不可编辑。您可以在智能体列表中启用、禁用或重置它们。',
+  'memory.tab.vocab': 'Vocabulary',
+  'predicateDiversity.colCount': 'Count',
+  'predicateDiversity.colFrequency': 'Frequency',
+  'predicateDiversity.colPredicate': 'Predicate',
+  'predicateDiversity.colRank': '#',
+  'predicateDiversity.empty': 'No knowledge graph yet.',
+  'predicateDiversity.emptyHint': 'As the assistant records relations about you, the shape of your predicate vocabulary will surface here.',
+  'predicateDiversity.errorPrefix': 'Could not load the graph:',
+  'predicateDiversity.intro': 'Every other lens analyses the graph (who points at whom). This lens analyses the VOCABULARY: how varied are the relations the assistant has built — and how evenly is that vocabulary used? Two graphs with the same number of relations can carry very different amounts of structural surprise.',
+  'predicateDiversity.loading': 'Computing vocabulary diversity…',
+  'predicateDiversity.metricDistinct': 'Distinct predicates',
+  'predicateDiversity.metricEntropy': 'Entropy (bits)',
+  'predicateDiversity.metricEvenness': 'Evenness',
+  'predicateDiversity.namespaceAll': 'All namespaces',
+  'predicateDiversity.namespaceLabel': 'Namespace',
+  'predicateDiversity.rankedHeading': 'Top predicates',
+  'predicateDiversity.retry': 'Retry',
+  'predicateDiversity.summaryCaption': '{relations} relations counted',
+  'predicateDiversity.summaryCaptionOne': '1 relation counted',
+  'predicateDiversity.title': 'Predicate Diversity',
 };
 
 export default messages;
