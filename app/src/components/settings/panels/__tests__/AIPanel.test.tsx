@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { listConnections as listComposioConnections } from '../../../../lib/composio/composioApi';
 import {
+  flushCloudProviders,
   listProviderModels,
   loadAISettings,
   loadLocalProviderSnapshot,
@@ -390,6 +391,51 @@ describe('AIPanel', () => {
     expect(
       within(dialog).getByRole('button', { name: /Sign in with OpenRouter/i })
     ).toBeInTheDocument();
+  });
+
+  it('stores the Novita API key and enables Novita as a built-in provider', async () => {
+    vi.mocked(loadAISettings).mockResolvedValue({ ...baseSettings, cloudProviders: [] });
+
+    renderWithProviders(<AIPanel />);
+    await waitFor(() =>
+      expect(screen.getByRole('switch', { name: /Connect Novita AI/i })).toBeInTheDocument()
+    );
+
+    fireEvent.click(screen.getByRole('switch', { name: /Connect Novita AI/i }));
+    const dialog = await screen.findByRole('dialog', { name: /Connect Novita AI/i });
+    fireEvent.change(within(dialog).getByLabelText(/API key/i), {
+      target: { value: 'sk-novita-test' },
+    });
+    fireEvent.click(within(dialog).getByRole('button', { name: /^Save$/i }));
+
+    await waitFor(() =>
+      expect(vi.mocked(setCloudProviderKey)).toHaveBeenCalledWith('novita', 'sk-novita-test')
+    );
+    await waitFor(() => expect(vi.mocked(listProviderModels)).toHaveBeenCalledWith('novita'));
+    await waitFor(() =>
+      expect(screen.getByRole('switch', { name: /Disconnect Novita AI/i })).toBeInTheDocument()
+    );
+
+    const flushedProviders = vi.mocked(flushCloudProviders).mock.calls[0]?.[0] ?? [];
+    const novitaFlush = flushedProviders.find((p: { slug: string }) => p.slug === 'novita');
+    expect(novitaFlush).toMatchObject({
+      slug: 'novita',
+      label: 'Novita AI',
+      endpoint: 'https://api.novita.ai/openai/v1',
+      auth_style: 'bearer',
+    });
+
+    const [, nextSettings] = vi.mocked(saveAISettings).mock.calls[0];
+    const novitaProvider = nextSettings.cloudProviders.find(
+      (p: { slug: string }) => p.slug === 'novita'
+    );
+    expect(novitaProvider).toMatchObject({
+      slug: 'novita',
+      label: 'Novita AI',
+      endpoint: 'https://api.novita.ai/openai/v1',
+      auth_style: 'bearer',
+      has_api_key: true,
+    });
   });
 
   it('stores the OpenRouter OAuth key and enables the provider chip', async () => {

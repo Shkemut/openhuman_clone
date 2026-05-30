@@ -126,6 +126,10 @@ const BUILTIN_PROVIDER_META: Record<string, { tone: string; label: string }> = {
     label: 'OpenRouter',
     tone: 'bg-slate-100 dark:bg-slate-500/15 ring-slate-300 text-slate-900 dark:text-slate-100',
   },
+  novita: {
+    label: 'Novita AI',
+    tone: 'bg-cyan-50 dark:bg-cyan-500/10 ring-cyan-200 text-cyan-900 dark:text-cyan-100',
+  },
   orcarouter: {
     label: 'OrcaRouter',
     tone: 'bg-sky-50 dark:bg-sky-500/10 ring-sky-200 text-sky-900 dark:text-sky-100',
@@ -618,15 +622,17 @@ const ProviderKeyDialog = ({
         ? 'sk-ant-...'
         : slug === 'openrouter'
           ? 'sk-or-...'
-          : slug === 'orcarouter'
-            ? 'sk-orca-...'
-            : slug === 'gmi'
-              ? 'gmi-...'
-              : slug === 'fireworks'
-                ? 'fw-...'
-                : slug === 'moonshot'
-                  ? 'sk-...'
-                  : 'your-api-key';
+          : slug === 'novita'
+            ? 'Novita API key'
+            : slug === 'orcarouter'
+              ? 'sk-orca-...'
+              : slug === 'gmi'
+                ? 'gmi-...'
+                : slug === 'fireworks'
+                  ? 'fw-...'
+                  : slug === 'moonshot'
+                    ? 'sk-...'
+                    : 'your-api-key';
 
   const fieldLabel = isLocalRuntime
     ? t('settings.ai.endpointUrlLabel')
@@ -2778,6 +2784,7 @@ const AIPanel = ({ embedded = false }: AIPanelProps = {}) => {
                   'openai',
                   'anthropic',
                   'openrouter',
+                  'novita',
                   'orcarouter',
                   'gmi',
                   'fireworks',
@@ -2831,6 +2838,7 @@ const AIPanel = ({ embedded = false }: AIPanelProps = {}) => {
                       'openai',
                       'anthropic',
                       'openrouter',
+                      'novita',
                       'orcarouter',
                       'gmi',
                       'fireworks',
@@ -3293,6 +3301,7 @@ const CloudProviderEditor = ({
       'openai',
       'anthropic',
       'openrouter',
+      'novita',
       'orcarouter',
       'gmi',
       'fireworks',
@@ -3455,6 +3464,8 @@ function defaultEndpointFor(slug: string): string {
       return 'https://api.anthropic.com/v1';
     case 'openrouter':
       return 'https://openrouter.ai/api/v1';
+    case 'novita':
+      return 'https://api.novita.ai/openai/v1';
     case 'orcarouter':
       return 'https://api.orcarouter.ai/v1';
     case 'gmi':
