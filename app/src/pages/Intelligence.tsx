@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
+import BeliefLedgerTab from '../components/intelligence/BeliefLedgerTab';
 import { ConfirmationModal } from '../components/intelligence/ConfirmationModal';
 import DiagramViewerTab from '../components/intelligence/DiagramViewerTab';
 import GraphCentralityTab from '../components/intelligence/GraphCentralityTab';
@@ -19,7 +20,7 @@ import type {
   ToastNotification,
 } from '../types/intelligence';
 
-type IntelligenceTab = 'memory' | 'subconscious' | 'tasks' | 'diagram' | 'centrality';
+type IntelligenceTab = 'memory' | 'subconscious' | 'tasks' | 'diagram' | 'centrality' | 'beliefs';
 
 export default function Intelligence() {
   const { t } = useT();
@@ -94,6 +95,7 @@ export default function Intelligence() {
       { id: 'subconscious', label: t('memory.tab.subconscious') },
       { id: 'diagram', label: t('memory.tab.diagram') },
       { id: 'centrality', label: t('memory.tab.centrality') },
+      { id: 'beliefs', label: t('memory.tab.beliefs') },
     ];
   const activeTabDef = tabs.find(tab => tab.id === activeTab);
 
@@ -182,6 +184,8 @@ export default function Intelligence() {
             {activeTab === 'diagram' && <DiagramViewerTab />}
 
             {activeTab === 'centrality' && <GraphCentralityTab />}
+
+            {activeTab === 'beliefs' && <BeliefLedgerTab onToast={addToast} />}
           </div>
         </div>
       </div>
