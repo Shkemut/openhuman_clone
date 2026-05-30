@@ -4480,6 +4480,19 @@ const messages: TranslationMap = {
   'autocomplete.debounceMs': 'Entprellung (ms)',
   'autocomplete.maxChars': 'Maximale Kontextzeichen',
   'autocomplete.overlayTtlMs': 'Overlay-Timeout (ms)',
+  'graphExport.countLabel': '{count} facts ready to export.',
+  'graphExport.downloadButton': 'Download {format}',
+  'graphExport.empty': 'No knowledge graph to export yet.',
+  'graphExport.emptyHint': 'Once the assistant records facts about you, you can export them here.',
+  'graphExport.errorPrefix': 'Could not load the graph:',
+  'graphExport.formatCsv': 'CSV',
+  'graphExport.formatJson': 'JSON',
+  'graphExport.formatLabel': 'Format',
+  'graphExport.intro': 'Take your knowledge graph with you. Download every recorded fact as JSON or CSV — your data, portable and yours to keep.',
+  'graphExport.loading': 'Loading the graph…',
+  'graphExport.retry': 'Retry',
+  'graphExport.title': 'Graph Export',
+  'memory.tab.export': 'Export',
 };
 
 export default messages;
