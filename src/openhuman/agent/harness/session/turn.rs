@@ -616,6 +616,51 @@ impl Agent {
                     }
                 }
 
+                // Resolve [IMAGE:…] / [FILE:…] markers in user messages
+                // BEFORE the provider request. Without this, marker text
+                // reaches the LLM verbatim and the model has no way to
+                // act on the referenced asset. The pipeline is no-op when
+                // the latest user turn has no markers (fast-path early
+                // return inside `prepare_messages_for_provider`).
+                let image_cfg = self
+                    .integration_runtime_config
+                    .as_ref()
+                    .map(|c| c.multimodal.clone())
+                    .unwrap_or_default();
+                let file_cfg = self
+                    .integration_runtime_config
+                    .as_ref()
+                    .map(|c| c.multimodal_files.clone())
+                    .unwrap_or_default();
+                let prepared = crate::openhuman::agent::multimodal::prepare_messages_for_provider(
+                    &messages, &image_cfg, &file_cfg,
+                )
+                .await?;
+                let mut messages = prepared.messages;
+
+                // Re-run the context-window trim now that multimodal
+                // expansion may have inlined up to
+                // `max_extracted_text_chars` per file (default 50k chars
+                // ≈ 12k tokens) into the user message body. Without this
+                // second pass the provider can receive payloads past the
+                // model's context window — the pre-multimodal trim was
+                // sized for the *original* marker text, not the rendered
+                // [FILE-EXTRACTED]/[FILE-ATTACHED]/[IMAGE:data:…] blocks.
+                if let Some(context_window) = context_window_for_model(&effective_model) {
+                    let budget_outcome =
+                        trim_chat_messages_to_budget(&mut messages, context_window);
+                    if budget_outcome.trimmed {
+                        log::warn!(
+                            "[agent_loop] post-multimodal provider messages trimmed model={} context_window={} original_tokens={} final_tokens={} messages_removed={}",
+                            effective_model,
+                            context_window,
+                            budget_outcome.original_tokens,
+                            budget_outcome.final_tokens,
+                            budget_outcome.messages_removed
+                        );
+                    }
+                }
+
                 last_provider_messages = Some(messages.clone());
 
                 log::info!(
