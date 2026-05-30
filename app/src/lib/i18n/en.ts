@@ -304,6 +304,7 @@ const en: TranslationMap = {
   'memory.tab.diagram': 'Diagram',
   'memory.tab.centrality': 'Centrality',
   'memory.tab.timeline': 'Timeline',
+  'memory.tab.completion': 'Completion',
   'memory.tab.settings': 'Settings',
   'memory.analyzeNow': 'Analyze Now',
   'memoryTimeline.title': 'Memory Timeline',
@@ -418,6 +419,32 @@ const en: TranslationMap = {
   'connectionPath.missingSource': '"{entity}" is not in the graph.',
   'connectionPath.missingTarget': '"{entity}" is not in the graph.',
   'connectionPath.noPath': 'No connection found between "{source}" and "{target}".',
+
+  'triadClosure.title': 'Graph Completion Hints',
+  'triadClosure.intro':
+    "Every other lens measures relations that ALREADY exist. This one surfaces what's MISSING: for every ordered pair (A, C) with no direct edge but several shared intermediaries A→B→C, propose creating A→C. Hints are ranked by the Adamic–Adar score — low-degree intermediaries weigh more, because a B that only knows A and C is much stronger evidence than a mega-hub that knows everyone.",
+  'triadClosure.loading': 'Computing closure hints…',
+  'triadClosure.errorPrefix': 'Could not load the graph:',
+  'triadClosure.retry': 'Retry',
+  'triadClosure.empty': 'No knowledge graph yet.',
+  'triadClosure.emptyHint':
+    'As the assistant records relations about you, suggested closing edges will surface here.',
+  'triadClosure.namespaceLabel': 'Namespace',
+  'triadClosure.namespaceAll': 'All namespaces',
+  'triadClosure.metricHints': 'Suggested edges',
+  'triadClosure.metricCandidates': 'Candidate pairs',
+  'triadClosure.metricSupport': 'Minimum support',
+  'triadClosure.summaryCaption': '{nodes} entities · {edges} directed edges',
+  'triadClosure.truncatedBadge': 'truncated',
+  'triadClosure.truncatedTitle':
+    'A hub-heavy source node hit the per-source wedge cap — some hints may be missing for that source.',
+  'triadClosure.noCandidates': 'No open triads — the graph has no wedges to close.',
+  'triadClosure.allFiltered':
+    '{count} candidate pairs filtered out by support floor — every closing wedge was single-intermediary. Lower minSupport to see them.',
+  'triadClosure.rankedHeading': 'Suggested edges to consider',
+  'triadClosure.suggestEdgeTo': 'suggest edge to',
+  'triadClosure.viaPrefix': 'via',
+  'triadClosure.extraIntermediaries': '+{n} more',
 
   // Memory Tree status panel (#1856 Part 1)
   'memoryTree.status.title': 'Memory Tree',
