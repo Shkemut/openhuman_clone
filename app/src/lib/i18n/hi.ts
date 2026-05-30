@@ -4189,6 +4189,31 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'बिल्ट-इन एजेंट संपादित नहीं किए जा सकते। आप एजेंट सूची से उन्हें सक्षम, अक्षम या रीसेट कर सकते हैं।',
+  // Chat — agent-generated artifacts (#2779)
+  'chat.artifact.aria': 'आर्टिफैक्ट: {title}',
+  'chat.artifact.generating': '{kind} बना रहा है…',
+  'chat.artifact.ready': 'तैयार',
+  'chat.artifact.failed': 'निर्माण विफल',
+  'chat.artifact.download': 'डाउनलोड',
+  'chat.artifact.downloading': 'डाउनलोड हो रहा है…',
+  'chat.artifact.downloaded': '{path} में सहेजा गया',
+  'chat.artifact.download_failed': 'डाउनलोड विफल: {reason}',
+  'chat.artifact.retry': 'पुनः प्रयास',
+  'chat.artifact.reveal': 'फ़ोल्डर में दिखाएं',
+  'chat.artifact.show_more': 'और दिखाएं',
+  'chat.artifact.show_less': 'कम दिखाएं',
+
+  // Chat — files panel (#3024)
+  'chat.files.chip.aria': 'इस चैट में {count} फ़ाइलें',
+  'chat.files.panel.aria': 'इस चैट की फ़ाइलें',
+  'chat.files.panel.title': 'फ़ाइलें ({count})',
+  'chat.files.panel.empty': 'अभी कोई फ़ाइल नहीं। एजेंट से एक बनाने को कहें।',
+  'chat.files.panel.close': 'फ़ाइल पैनल बंद करें',
+  'chat.files.delete.aria': '{title} हटाएं',
+  'chat.files.delete.confirm': 'यह फ़ाइल हटाएं?',
+  'chat.files.delete.cancel': 'रद्द करें',
+  'chat.files.delete.action': 'हटाएं',
+  'chat.files.delete.failed': 'फ़ाइल हटाई नहीं जा सकी। पुनः प्रयास करें।',
 };
 
 export default messages;

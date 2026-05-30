@@ -6,7 +6,9 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { type ChatSendError, chatSendError } from '../chat/chatSendError';
 import { checkPromptInjection, promptGuardMessage } from '../chat/promptInjectionGuard';
 import ApprovalRequestCard from '../components/chat/ApprovalRequestCard';
+import ArtifactCard from '../components/chat/ArtifactCard';
 import AttachmentPreview from '../components/chat/AttachmentPreview';
+import ChatFilesChip from '../components/chat/ChatFilesChip';
 import TokenUsagePill from '../components/chat/TokenUsagePill';
 import { ConfirmationModal } from '../components/intelligence/ConfirmationModal';
 import PillTabBar from '../components/PillTabBar';
@@ -232,6 +234,7 @@ const Conversations = ({
   const inferenceStatusByThread = useAppSelector(
     state => state.chatRuntime.inferenceStatusByThread
   );
+  const artifactsByThread = useAppSelector(state => state.chatRuntime.artifactsByThread);
   const pendingApprovalByThread = useAppSelector(
     state => state.chatRuntime.pendingApprovalByThread
   );
@@ -1515,6 +1518,9 @@ const Conversations = ({
                   +
                 </button>
               </div>
+              {(selectedThreadId ?? activeThreadId) && (
+                <ChatFilesChip threadId={(selectedThreadId ?? activeThreadId) as string} />
+              )}
               <TokenUsagePill />
               <button
                 data-testid="new-thread-button"
@@ -2131,6 +2137,26 @@ const Conversations = ({
                 <ApprovalRequestCard threadId={approvalThreadId} approval={pendingApproval} />
               </div>
             ) : null;
+          })()}
+
+          {(() => {
+            // Surface in-flight + failed artifact cards above the composer
+            // (#2779). Mirrors the approval-card placement so the user sees
+            // the spinner / error without scrolling. `ready` cards are
+            // delegated to the header ChatFilesChip panel (#3024) so the
+            // chat scroll area isn't permanently occupied — restored decks
+            // are listable from the chip on demand.
+            const artifactThreadId = selectedThreadId ?? activeThreadId;
+            const all = artifactThreadId ? (artifactsByThread[artifactThreadId] ?? []) : [];
+            const live = all.filter(a => a.status !== 'ready');
+            if (live.length === 0) return null;
+            return (
+              <div className="mb-2 flex flex-col gap-2">
+                {live.map(artifact => (
+                  <ArtifactCard key={artifact.artifactId} artifact={artifact} />
+                ))}
+              </div>
+            );
           })()}
 
           {composer === 'mic-cloud' ? (

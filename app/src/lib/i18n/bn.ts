@@ -4182,6 +4182,31 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'বিল্ট-ইন এজেন্ট সম্পাদনা করা যাবে না। আপনি এজেন্ট তালিকা থেকে সেগুলো সক্রিয়, নিষ্ক্রিয় বা পুনরায় সেট করতে পারেন।',
+  // Chat — agent-generated artifacts (#2779)
+  'chat.artifact.aria': 'আর্টিফ্যাক্ট: {title}',
+  'chat.artifact.generating': '{kind} তৈরি হচ্ছে…',
+  'chat.artifact.ready': 'প্রস্তুত',
+  'chat.artifact.failed': 'তৈরি ব্যর্থ হয়েছে',
+  'chat.artifact.download': 'ডাউনলোড',
+  'chat.artifact.downloading': 'ডাউনলোড হচ্ছে…',
+  'chat.artifact.downloaded': '{path} এ সংরক্ষিত',
+  'chat.artifact.download_failed': 'ডাউনলোড ব্যর্থ: {reason}',
+  'chat.artifact.retry': 'পুনরায় চেষ্টা',
+  'chat.artifact.reveal': 'ফোল্ডারে দেখান',
+  'chat.artifact.show_more': 'আরও দেখুন',
+  'chat.artifact.show_less': 'কম দেখুন',
+
+  // Chat — files panel (#3024)
+  'chat.files.chip.aria': 'এই চ্যাটে {count}টি ফাইল',
+  'chat.files.panel.aria': 'এই চ্যাটের ফাইল',
+  'chat.files.panel.title': 'ফাইল ({count})',
+  'chat.files.panel.empty': 'এখনো কোনো ফাইল নেই। এজেন্টকে একটি তৈরি করতে বলুন।',
+  'chat.files.panel.close': 'ফাইল প্যানেল বন্ধ করুন',
+  'chat.files.delete.aria': '{title} মুছুন',
+  'chat.files.delete.confirm': 'এই ফাইলটি মুছবেন?',
+  'chat.files.delete.cancel': 'বাতিল',
+  'chat.files.delete.action': 'মুছুন',
+  'chat.files.delete.failed': 'ফাইল মোছা যায়নি। আবার চেষ্টা করুন।',
 };
 
 export default messages;

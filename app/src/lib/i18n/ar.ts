@@ -4110,6 +4110,31 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'لا يمكن تعديل العوامل المدمجة. يمكنك تفعيلها أو تعطيلها أو إعادة ضبطها من قائمة العوامل.',
+  // Chat — agent-generated artifacts (#2779)
+  'chat.artifact.aria': 'الملف: {title}',
+  'chat.artifact.generating': 'جارٍ إنشاء {kind}…',
+  'chat.artifact.ready': 'جاهز',
+  'chat.artifact.failed': 'فشل الإنشاء',
+  'chat.artifact.download': 'تنزيل',
+  'chat.artifact.downloading': 'جارٍ التنزيل…',
+  'chat.artifact.downloaded': 'تم الحفظ في {path}',
+  'chat.artifact.download_failed': 'فشل التنزيل: {reason}',
+  'chat.artifact.retry': 'إعادة المحاولة',
+  'chat.artifact.reveal': 'عرض في المجلد',
+  'chat.artifact.show_more': 'عرض المزيد',
+  'chat.artifact.show_less': 'عرض أقل',
+
+  // Chat — files panel (#3024)
+  'chat.files.chip.aria': '{count} ملفات في هذه المحادثة',
+  'chat.files.panel.aria': 'ملفات في هذه المحادثة',
+  'chat.files.panel.title': 'الملفات ({count})',
+  'chat.files.panel.empty': 'لا توجد ملفات بعد. اطلب من الوكيل إنشاء واحد.',
+  'chat.files.panel.close': 'إغلاق لوحة الملفات',
+  'chat.files.delete.aria': 'حذف {title}',
+  'chat.files.delete.confirm': 'هل تريد حذف هذا الملف؟',
+  'chat.files.delete.cancel': 'إلغاء',
+  'chat.files.delete.action': 'حذف',
+  'chat.files.delete.failed': 'تعذّر حذف الملف. حاول مرة أخرى.',
 };
 
 export default messages;

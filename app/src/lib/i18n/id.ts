@@ -4199,6 +4199,31 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     'Agen bawaan tidak dapat diedit. Anda dapat mengaktifkan, menonaktifkan, atau meresetnya dari daftar agen.',
+  // Chat — agent-generated artifacts (#2779)
+  'chat.artifact.aria': 'Artefak: {title}',
+  'chat.artifact.generating': 'Membuat {kind}…',
+  'chat.artifact.ready': 'Siap',
+  'chat.artifact.failed': 'Gagal dibuat',
+  'chat.artifact.download': 'Unduh',
+  'chat.artifact.downloading': 'Mengunduh…',
+  'chat.artifact.downloaded': 'Disimpan ke {path}',
+  'chat.artifact.download_failed': 'Unduhan gagal: {reason}',
+  'chat.artifact.retry': 'Coba lagi',
+  'chat.artifact.reveal': 'Tampilkan di folder',
+  'chat.artifact.show_more': 'Tampilkan selengkapnya',
+  'chat.artifact.show_less': 'Tampilkan lebih sedikit',
+
+  // Chat — files panel (#3024)
+  'chat.files.chip.aria': '{count} file di chat ini',
+  'chat.files.panel.aria': 'File di chat ini',
+  'chat.files.panel.title': 'File ({count})',
+  'chat.files.panel.empty': 'Belum ada file. Minta agen membuatnya.',
+  'chat.files.panel.close': 'Tutup panel file',
+  'chat.files.delete.aria': 'Hapus {title}',
+  'chat.files.delete.confirm': 'Hapus file ini?',
+  'chat.files.delete.cancel': 'Batal',
+  'chat.files.delete.action': 'Hapus',
+  'chat.files.delete.failed': 'Tidak bisa menghapus file. Coba lagi.',
 };
 
 export default messages;
