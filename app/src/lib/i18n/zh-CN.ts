@@ -3938,6 +3938,26 @@ const messages: TranslationMap = {
   'settings.agents.editor.toolsDone': 'Done',
   'settings.agents.editor.builtInReadonly':
     '内置智能体不可编辑。您可以在智能体列表中启用、禁用或重置它们。',
+  'memory.tab.specialisation': 'Specialisation',
+  'subjectPredicateMI.colDominant': 'Top predicate',
+  'subjectPredicateMI.colRank': '#',
+  'subjectPredicateMI.colRelations': 'Rels',
+  'subjectPredicateMI.colSpecialisation': 'Specialisation',
+  'subjectPredicateMI.colSubject': 'Subject',
+  'subjectPredicateMI.empty': 'No knowledge graph yet.',
+  'subjectPredicateMI.emptyHint': 'As the assistant records relations about you, the per-subject specialisation profile will surface here.',
+  'subjectPredicateMI.errorPrefix': 'Could not load the graph:',
+  'subjectPredicateMI.intro': 'Mutual information between subjects and predicates: how much does knowing the entity predict which relation kind it will use? Globally it surfaces whether subjects speak in fixed roles or share a free vocabulary. Per entity, it ranks the specialists (subjects who concentrate on a single predicate) above the generalists (subjects whose predicates are evenly spread).',
+  'subjectPredicateMI.loading': 'Computing specialisation profile…',
+  'subjectPredicateMI.metricMI': 'Mutual information (bits)',
+  'subjectPredicateMI.metricNMI': 'Normalised MI',
+  'subjectPredicateMI.metricSubjects': 'Subjects',
+  'subjectPredicateMI.namespaceAll': 'All namespaces',
+  'subjectPredicateMI.namespaceLabel': 'Namespace',
+  'subjectPredicateMI.rankedHeading': 'Most-to-least specialised subjects',
+  'subjectPredicateMI.retry': 'Retry',
+  'subjectPredicateMI.summaryCaption': 'H(S) = {hs} bits · H(P) = {hp} bits',
+  'subjectPredicateMI.title': 'Subject-Predicate Specialisation',
 };
 
 export default messages;
