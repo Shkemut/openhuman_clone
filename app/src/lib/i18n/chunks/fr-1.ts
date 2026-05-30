@@ -1632,6 +1632,28 @@ const fr1: TranslationMap = {
   'graphCentrality.bridgeBadge': 'connector',
   'graphCentrality.bridgeTitle': 'Connector — more influential than its link count suggests',
   'graphCentrality.degreeTitle': '{in} in · {out} out',
+  'memory.tab.gaps': 'Gaps',
+  'knowledgeGaps.title': 'Knowledge Gaps',
+  'knowledgeGaps.intro':
+    'The inverse of centrality: entities the assistant has barely recorded anything about — orphans (no connections) and leaves (a single connection) — the best candidates to learn more about.',
+  'knowledgeGaps.loading': 'Finding gaps…',
+  'knowledgeGaps.errorPrefix': 'Could not load the graph:',
+  'knowledgeGaps.retry': 'Retry',
+  'knowledgeGaps.empty': 'No knowledge graph yet.',
+  'knowledgeGaps.emptyHint':
+    'As the assistant records facts, sparsely-connected entities will surface here.',
+  'knowledgeGaps.metricEntities': 'Entities',
+  'knowledgeGaps.metricOrphans': 'Orphans',
+  'knowledgeGaps.metricLeaves': 'Leaves',
+  'knowledgeGaps.ratioCaption': '{ratio}% of entities are sparsely connected',
+  'knowledgeGaps.allConnected': 'Every entity is well-connected — no gaps found.',
+  'knowledgeGaps.heading': 'Sparse entities',
+  'knowledgeGaps.kindOrphan': 'orphan',
+  'knowledgeGaps.kindLeaf': 'leaf',
+  'knowledgeGaps.objectOnly': 'mentioned, never described',
+  'knowledgeGaps.truncated': 'Showing {shown} of {total} sparse entities.',
+  'knowledgeGaps.namespaceLabel': 'Namespace',
+  'knowledgeGaps.namespaceAll': 'All namespaces',
 };
 
 export default fr1;
