@@ -300,6 +300,7 @@ const en: TranslationMap = {
   'memory.tab.calls': 'Calls',
   'memory.tab.diagram': 'Diagram',
   'memory.tab.centrality': 'Centrality',
+  'memory.tab.specialisation': 'Specialisation',
   'memory.tab.settings': 'Settings',
   'memory.analyzeNow': 'Analyze Now',
   'graphCentrality.title': 'Knowledge Graph Centrality',
@@ -327,6 +328,28 @@ const en: TranslationMap = {
   'graphCentrality.bridgeBadge': 'connector',
   'graphCentrality.bridgeTitle': 'Connector — more influential than its link count suggests',
   'graphCentrality.degreeTitle': '{in} in · {out} out',
+
+  'subjectPredicateMI.title': 'Subject-Predicate Specialisation',
+  'subjectPredicateMI.intro':
+    'Mutual information between subjects and predicates: how much does knowing the entity predict which relation kind it will use? Globally it surfaces whether subjects speak in fixed roles or share a free vocabulary. Per entity, it ranks the specialists (subjects who concentrate on a single predicate) above the generalists (subjects whose predicates are evenly spread).',
+  'subjectPredicateMI.loading': 'Computing specialisation profile…',
+  'subjectPredicateMI.errorPrefix': 'Could not load the graph:',
+  'subjectPredicateMI.retry': 'Retry',
+  'subjectPredicateMI.empty': 'No knowledge graph yet.',
+  'subjectPredicateMI.emptyHint':
+    'As the assistant records relations about you, the per-subject specialisation profile will surface here.',
+  'subjectPredicateMI.namespaceLabel': 'Namespace',
+  'subjectPredicateMI.namespaceAll': 'All namespaces',
+  'subjectPredicateMI.metricMI': 'Mutual information (bits)',
+  'subjectPredicateMI.metricNMI': 'Normalised MI',
+  'subjectPredicateMI.metricSubjects': 'Subjects',
+  'subjectPredicateMI.summaryCaption': 'H(S) = {hs} bits · H(P) = {hp} bits',
+  'subjectPredicateMI.rankedHeading': 'Most-to-least specialised subjects',
+  'subjectPredicateMI.colRank': '#',
+  'subjectPredicateMI.colSubject': 'Subject',
+  'subjectPredicateMI.colSpecialisation': 'Specialisation',
+  'subjectPredicateMI.colDominant': 'Top predicate',
+  'subjectPredicateMI.colRelations': 'Rels',
 
   // Memory Tree status panel (#1856 Part 1)
   'memoryTree.status.title': 'Memory Tree',
